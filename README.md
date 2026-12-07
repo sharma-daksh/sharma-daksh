@@ -84,17 +84,13 @@
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=sharma-daksh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharma-daksh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sharma-daksh&theme=tokyonight" alt="GitHub Stats" />
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sharma-daksh&theme=tokyonight" alt="Top Languages" />
 
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=sharma-daksh&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sharma-daksh&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="Contribution Activity Graph" />
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,50:1F6FEB,100:0D1117&height=100&section=footer" width="100%" alt="Footer Wave" />
+</div>
